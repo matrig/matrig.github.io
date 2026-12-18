@@ -19,6 +19,14 @@
   additional_links:
     - preprint: "https://arxiv.org/abs/2605.18413"
 
+- title: "Quantifying Uncertainty Through Coverage in Latent Semantic Space"
+  authors: "G. Carrino, B. Ebouky, K. Hose, M. Rigotti"
+  publication: "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+  issue: "AACL Findings"
+  year: 2026
+  url: "https://aclanthology.org/2026.findings-aacl.125/"
+  pdf: "publications/articles/carrino2026.pdf"
+
 - title: "Revisiting Group Relative Policy Optimization: Insights into On-Policy and Off-Policy Training"
   authors: "Y. Mroueh, N. Dupuis, B. Belgodere, A. Nitsure, M. Rigotti, K. Greenewald, J. Navratil, J. Ross, J. Rios"
   publication: "International Conference on Learning Representations"
