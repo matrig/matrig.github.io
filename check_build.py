@@ -44,7 +44,7 @@ def build():
     cmd = [
         "podman", "run", "--rm", "--userns=keep-id", "-e", "HOME=/tmp",
         "--entrypoint", "", "-v", f"{ROOT}:/srv/jekyll:z", "-w", "/srv/jekyll",
-        "docker.io/jekyll/jekyll:4", "/usr/gem/bin/jekyll", "build",
+        "docker.io/jekyll/jekyll:4", "jekyll", "build",
     ]
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode != 0:
