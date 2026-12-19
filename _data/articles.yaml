@@ -4,6 +4,7 @@
   issue: "NeurIPS"
   year: 2026
   url: "https://neurips.cc/virtual/2026/poster/152787"
+  pdf: "publications/articles/rigotti2026.pdf"
   additional_links:
     - preprint: "https://arxiv.org/abs/2603.16849"
     - code: "https://github.com/IBM/gist-neurips-2026"
