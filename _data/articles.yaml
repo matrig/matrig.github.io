@@ -18,6 +18,7 @@
   pdf: "publications/articles/farronato2026.pdf"
   additional_links:
     - preprint: "https://arxiv.org/abs/2605.18413"
+    - dataset: "https://huggingface.co/datasets/ibm-research/cif-dataset"
 
 - title: "Quantifying Uncertainty Through Coverage in Latent Semantic Space"
   authors: "G. Carrino, B. Ebouky, K. Hose, M. Rigotti"
