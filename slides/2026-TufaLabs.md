@@ -1,5 +1,7 @@
 ---
 title: "Less Compute, More Brain"
+include-in-header:
+  text: '<meta name="description" content="Talk at Tufa Labs (2026) by Mattia Rigotti, IBM Research: brain-inspired structure for LLM alignment, reasoning with cognitive tools, and visual reasoning.">'
 subtitle: "Brain-inspired structure for alignment, reasoning, and vision"
 keywords: ":brain-inspired:modularity:alignment:reasoning:VLM:AOT:cognitive-tools:SPARC:tufa:"
 author:

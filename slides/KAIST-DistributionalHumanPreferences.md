@@ -1,5 +1,7 @@
 ---
 title: "Distributional approach to human preferences for LLM alignment"
+include-in-header:
+  text: '<meta name="description" content="KAIST BCS Colloquium talk (2024) by Mattia Rigotti, IBM Research: a distributional approach to human preferences and LLM alignment via optimal transport.">'
 keywords: ":AOT:alignment:KAIST:presentation:talk:"
 subtitle: KAIST BCS Colloquium
 author:

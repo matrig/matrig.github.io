@@ -1,5 +1,7 @@
 ---
 title: "*Better* models of human preferences for *better* LLM alignment"
+include-in-header:
+  text: '<meta name="description" content="INI Colloquium talk (2025) by Mattia Rigotti, IBM Research: distributional models of human preferences and LLM alignment via optimal transport (AOT).">'
 keywords: ":AOT:alignment:INI:presentation:talk:"
 subtitle: INI Colloquium
 author:
