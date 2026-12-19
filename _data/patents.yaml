@@ -1,3 +1,9 @@
+- title: "Distributional preference alignment of machine learning models via optimal transport"
+  authors: "Y. Mroueh, B.M. Belgodere, M. Rigotti, A. Nitsure, M. Yurochkin, K.H. Greenewald, J. Navratil, J. Ross, I. Melnyk"
+  reference: "US Patent App. 2026/0330291 A1"
+  year: 2026
+  link: "https://patents.google.com/patent/US20260330291A1/en"
+
 - title: "Identifying and using a highest ranked model to perform a task"
   authors: "Y. Mroueh, A. Nitsure, M. Rigotti, K.H. Greenewald, G. Rioux"
   reference: "US Patent App. 2026/0329647 A1"
