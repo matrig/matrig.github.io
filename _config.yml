@@ -1,3 +1,4 @@
 title: Mattia Rigotti
 timezone: Europe/Zurich
 url: https://www.matrig.net
+exclude: [slides/*.md]
