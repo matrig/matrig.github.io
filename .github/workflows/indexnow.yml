@@ -1,0 +1,39 @@
+name: IndexNow
+
+on:
+  workflow_run:
+    workflows: [pages-build-deployment]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  submit:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Submit changed URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          HOST: www.matrig.net
+          KEY: 8b804ef658acaf0427c28376413af28e
+        run: |
+          # The last successful deploy before this one bounds the diff, even if newer deploys finished meanwhile.
+          prev=$(gh run list -w pages-build-deployment -s success -L 20 --json databaseId,headSha \
+            -q "map(select(.databaseId < $RUN_ID))[0].headSha // empty")
+          {
+            printf '%s\n' "" llms.txt llms-full.txt
+            if [ -n "$prev" ]; then
+              gh api "repos/{owner}/{repo}/compare/$prev...$SHA" --paginate -q '.files[] | select(.status == "added" or .status == "modified") | .filename | select(test("^publications/.*\\.pdf$"))'
+            fi
+          } | jq -Rn --arg host "$HOST" --arg key "$KEY" '{
+                host: $host, key: $key, keyLocation: "https://\($host)/\($key).txt",
+                urlList: [inputs | "https://\($host)/\(.)"]
+              }' | tee /dev/stderr \
+            | curl -fsS -w '%{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' \
+                --data-binary @- https://api.indexnow.org/indexnow
